@@ -97,3 +97,4 @@ dotnet test
 - Dockerfile for containerized deployment
 - React/Angular front-end consuming these endpoints
 - Real `Users` table with hashed passwords + refresh tokens
+"# student-management-api" 
