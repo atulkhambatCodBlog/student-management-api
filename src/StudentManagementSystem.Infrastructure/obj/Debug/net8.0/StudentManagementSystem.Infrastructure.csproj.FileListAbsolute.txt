@@ -1,0 +1,15 @@
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.deps.json
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.pdb
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Core.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Core.pdb
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.AssemblyInfo.cs
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentM.DB26BE34.Up2Date
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\refint\StudentManagementSystem.Infrastructure.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.pdb
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\ref\StudentManagementSystem.Infrastructure.dll

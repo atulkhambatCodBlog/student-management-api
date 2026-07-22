@@ -1,0 +1,11 @@
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.deps.json
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.pdb
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.AssemblyInfoInputs.cache
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.AssemblyInfo.cs
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.csproj.CoreCompileInputs.cache
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\refint\StudentManagementSystem.Core.dll
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.pdb
+C:\atul khambat\StudentManagementSystem\src\StudentManagementSystem.Core\obj\Debug\net8.0\ref\StudentManagementSystem.Core.dll
